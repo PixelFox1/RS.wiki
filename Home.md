@@ -1,6 +1,6 @@
 # The RS Project
 
-The RS Project is the goal to create a hackable, Open-Source Video Game System.
+The RS Project's goal is to create a hackable, Open-Source Video Game System.
 
 Specs:
 
