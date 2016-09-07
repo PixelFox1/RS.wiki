@@ -12,6 +12,6 @@ Specs:
 
 **Input**: Up/Down/Left/Right/A/B Buttons. Detects Pressure Applied.
 
-**WIFI**: Supports WEP, WPA and WPA2 encryption.
+**WiFi**: Supports WEP, WPA and WPA2 encryption.
 
 **Status**: In prototype.
