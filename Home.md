@@ -15,3 +15,5 @@ Specs:
 **WiFi**: Supports WEP, WPA and WPA2 encryption.
 
 **Status**: In prototype.
+
+**Cost**: $130
