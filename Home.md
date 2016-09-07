@@ -8,8 +8,10 @@ Specs:
 
 **Screen**: 320x480, 18-bit color, Touch
 
-**Sound**: TBA
+**Sound**: MIDI Synth
 
 **Input**: Up/Down/Left/Right/A/B Buttons. Detects Pressure Applied.
+
+**WIFI**: Supports WEP, WPA and WPA2 encryption.
 
 **Status**: In prototype.
