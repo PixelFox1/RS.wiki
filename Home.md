@@ -16,4 +16,4 @@ Specs:
 
 **Status**: In prototype.
 
-**Cost**: $130
+**Cost**: $130 (Goal: $50)
